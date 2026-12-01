@@ -39,7 +39,7 @@ Scripts live in this skill's `scripts/`; call them with absolute paths.
 
 ## Steps
 1. **Project:** `python scripts/new_project.py <name> --url <reel URL>` (or `--video file`) from the folder the
-   user works in (default `C:\Users\Ayussh\Local Environment`). `--example mahadev` starts from the worked example.
+   user works in (the current working directory). `--example mahadev` starts from the worked example.
 2. **Map the source:** `python scripts/analyze.py <project> --lang hi` -> word times, scene cuts, beat onsets and
    2-fps contact sheets in `<project>/analysis/`. Read the sheets: burned-in subtitles (-> `"unsub": true`), the
    source's own title card / black gap (-> `"title"` with `freeze` = a clean frame before it), one subject per shot?

@@ -13,3 +13,7 @@ The engine is copied from a local clone into each project by `new_project.py`; t
 or docs, and no source footage. Fonts: IM Fell English by Igino Marini (SIL OFL 1.1, `template/fonts/OFL.txt`).
 
 Only remake footage you have permission to use.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The bundled fonts stay under the SIL OFL 1.1.
